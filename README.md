@@ -7,8 +7,8 @@ Basic Track · English
 
 | Student | ID | GitHub username | Actual individual contribution and evidence |
 |---|---|---|---|
-| Maksym Romanovskyi | 71614 | [vistula-team-project-71614](https://github.com/vistula-team-project-71614) | [describe your work and link commits or pull requests if available] |
-| Mykola Kuts | 71521 | [vistula-team-project-71521](https://github.com/vistula-team-project-71521) | [describe your work and link commits or pull requests if available] |
+| Maksym Romanovskyi | 71614 | [vistula-team-project-71614](https://github.com/vistula-team-project-71614) | Prepared half of the presentation slides and co-produced the video. |
+| Mykola Kuts | 71521 | [vistula-team-project-71521](https://github.com/vistula-team-project-71521) | Prepared half of the presentation slides and co-produced the video. |
 
 ## Submission links
 
