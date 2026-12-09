@@ -13,7 +13,7 @@ Basic Track · English
 ## Submission links
 
 - Individual GitHub repository URL: [B03-MVC-Layered-Architecture](https://github.com/vistula-team-project-71614/B03-MVC-Layered-Architecture)
-- Shared YouTube recording URL: `PASTE_YOUTUBE_LINK_HERE`
+- Shared YouTube recording URL: https://youtu.be/nFw99xCRjQE
 - Editable PowerPoint: [presentation.pptx](presentation.pptx)
 - Shareable URL for the editable PowerPoint: [GitHub file page](https://github.com/vistula-team-project-71614/B03-MVC-Layered-Architecture/blob/main/presentation.pptx)
 
